@@ -56,12 +56,13 @@ Revise concepts whenever you need a refresher:
 4. **Bookmark & Revisit:** Save tricky questions and review missed answers until you master them.
 
 ---
-
 ## 📸 Screenshots
 
-<img width="270" alt="Daily Challenge & Practice Sets" src="https://play-lh.googleusercontent.com/pcsb/AEecphZFGWO8W2CNYLRKPgqjhAAbXReX02z136yibe-v9bSTWRbvUUq_SdkEcX1w_bNrOD51QyIinVI6lOLj1sL27uENkK61gQ=w526-h296-rw" />
-<img width="270" alt="Study Library" src="https://play-lh.googleusercontent.com/pcsb/AEecphakptIRoTUtB_dynJgB-g7vH0DhHPAiEOkznC_1HdJnbi-FEU_4g1y7jeRzFPaxVw25LCbrLFydZUrJvpKfnfLrGpWpOnDR=w526-h296-rw" />
-<img width="270" alt="Mock Analysis & Topic Accuracy" src="https://play-lh.googleusercontent.com/pcsb/AEecphb2H5xiDKqEk5KNMdZz2CE3PwBUV0kRQe2hBVOTNovBA9USv42aq5xVOA7_cy-wX5fq2Qy_exOjYDTmTOgmvNecGrtqfvsl=w526-h296-rw" />
+<p align="center">
+  <img width="31%" alt="Daily Challenge & Practice Sets" src="https://play-lh.googleusercontent.com/pcsb/AEecphZFGWO8W2CNYLRKPgqjhAAbXReX02z136yibe-v9bSTWRbvUUq_SdkEcX1w_bNrOD51QyIinVI6lOLj1sL27uENkK61gQ=w526-h296-rw" />
+  <img width="31%" alt="Study Library" src="https://play-lh.googleusercontent.com/pcsb/AEecphakptIRoTUtB_dynJgB-g7vH0DhHPAiEOkznC_1HdJnbi-FEU_4g1y7jeRzFPaxVw25LCbrLFydZUrJvpKfnfLrGpWpOnDR=w526-h296-rw" />
+  <img width="31%" alt="Mock Analysis & Topic Accuracy" src="https://play-lh.googleusercontent.com/pcsb/AEecphb2H5xiDKqEk5KNMdZz2CE3PwBUV0kRQe2hBVOTNovBA9USv42aq5xVOA7_cy-wX5fq2Qy_exOjYDTmTOgmvNecGrtqfvsl=w526-h296-rw" />
+</p>
 
 ---
 
